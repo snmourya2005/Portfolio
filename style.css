@@ -3,31 +3,32 @@
    ========================================================================== */
 
 :root {
-  --bg-primary: #080d1a;
-  --bg-secondary: #0f172a;
-  --bg-card: rgba(15, 23, 42, 0.75);
-  --bg-card-hover: rgba(30, 41, 59, 0.85);
-  --bg-glass: rgba(15, 23, 42, 0.65);
+  /* Light Blue, Dark Blue & White Theme */
+  --bg-primary: #0a192f;
+  --bg-secondary: #112240;
+  --bg-card: rgba(17, 34, 64, 0.88);
+  --bg-card-hover: rgba(23, 42, 77, 0.95);
+  --bg-glass: rgba(10, 25, 47, 0.85);
   
-  --border-color: rgba(255, 255, 255, 0.08);
-  --border-hover: rgba(6, 182, 212, 0.4);
+  --border-color: rgba(125, 211, 252, 0.22);
+  --border-hover: rgba(56, 189, 248, 0.6);
   
-  --text-primary: #f8fafc;
-  --text-secondary: #94a3b8;
-  --text-muted: #64748b;
+  --text-primary: #ffffff;
+  --text-secondary: #bae6fd;
+  --text-muted: #7dd3fc;
   
-  --accent-cyan: #06b6d4;
-  --accent-indigo: #6366f1;
-  --accent-spring: #10b981;
-  --accent-java: #f97316;
-  --accent-mysql: #0284c7;
-  --accent-purple: #a855f7;
+  --accent-cyan: #38bdf8;
+  --accent-indigo: #0284c7;
+  --accent-spring: #38bdf8;
+  --accent-java: #7dd3fc;
+  --accent-mysql: #0ea5e9;
+  --accent-purple: #60a5fa;
   
   --font-main: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
   
-  --shadow-glow: 0 0 25px rgba(6, 182, 212, 0.2);
-  --shadow-card: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+  --shadow-glow: 0 0 25px rgba(56, 189, 248, 0.25);
+  --shadow-card: 0 10px 30px -10px rgba(2, 12, 27, 0.7);
   --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
