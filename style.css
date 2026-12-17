@@ -1761,3 +1761,43 @@ footer div {
   color: var(--color-5) !important;
 }
 
+/* Contrast & Visibility Fixes */
+.card span:not(.badge):not(.btn):not(.skill-tag),
+.card div:not(.badge):not(.btn-primary),
+.contact-val {
+  color: #0b2545 !important;
+}
+
+.project-badge-pill {
+  background: #fdfeff !important;
+  color: #2a6bb4 !important;
+  border: 1px solid #dff0ff !important;
+  -webkit-text-fill-color: #2a6bb4 !important;
+}
+
+.stat-card,
+.highlight-item,
+.social-link {
+  background: #fdfeff !important;
+  border: 1.5px solid rgba(42, 107, 180, 0.25) !important;
+  color: #0b2545 !important;
+}
+
+.stat-label,
+.highlight-text p {
+  color: #1e3a5f !important;
+}
+
+.nav-logo span,
+.mobile-toggle {
+  color: #ffffff !important;
+}
+
+.hero-portrait-card h3,
+.hero-portrait-card p,
+.hero-portrait-card span,
+.portrait-info h3,
+.portrait-info p {
+  color: #ffffff !important;
+}
+
