@@ -1678,6 +1678,8 @@ body {
 .modal-title,
 h1, h2, h3, h4 {
   color: #0066ff !important;
+  -webkit-text-fill-color: #0066ff !important;
+  background: none !important;
 }
 
 .section-desc,
