@@ -3,32 +3,40 @@
    ========================================================================== */
 
 :root {
-  /* Light Blue, Dark Blue & White Theme */
-  --bg-primary: #0a192f;
-  --bg-secondary: #112240;
-  --bg-card: rgba(17, 34, 64, 0.88);
-  --bg-card-hover: rgba(23, 42, 77, 0.95);
-  --bg-glass: rgba(10, 25, 47, 0.85);
+  --color-1: #5c91c8;
+  --color-2: #467db9;
+  --color-3: #dff0ff;
+  --color-4: #78a6d7;
+  --color-5: #fdfeff;
+  --color-6: #2a6bb4;
+  --color-7: #2a6bb4;
+
+  /* Light Blue & Crisp White Theme */
+  --bg-primary: var(--color-5);
+  --bg-secondary: var(--color-3);
+  --bg-card: rgba(223, 240, 255, 0.72);
+  --bg-card-hover: rgba(223, 240, 255, 0.96);
+  --bg-glass: rgba(253, 254, 255, 0.88);
   
-  --border-color: rgba(125, 211, 252, 0.22);
-  --border-hover: rgba(56, 189, 248, 0.6);
+  --border-color: rgba(120, 166, 215, 0.45);
+  --border-hover: var(--color-6);
   
-  --text-primary: #ffffff;
-  --text-secondary: #bae6fd;
-  --text-muted: #7dd3fc;
+  --text-primary: #0f2942;
+  --text-secondary: var(--color-2);
+  --text-muted: var(--color-1);
   
-  --accent-cyan: #38bdf8;
-  --accent-indigo: #0284c7;
-  --accent-spring: #38bdf8;
-  --accent-java: #7dd3fc;
-  --accent-mysql: #0ea5e9;
-  --accent-purple: #60a5fa;
+  --accent-cyan: var(--color-6);
+  --accent-indigo: var(--color-2);
+  --accent-spring: var(--color-6);
+  --accent-java: var(--color-1);
+  --accent-mysql: var(--color-4);
+  --accent-purple: var(--color-2);
   
   --font-main: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
   
-  --shadow-glow: 0 0 25px rgba(56, 189, 248, 0.25);
-  --shadow-card: 0 10px 30px -10px rgba(2, 12, 27, 0.7);
+  --shadow-glow: 0 8px 25px rgba(42, 107, 180, 0.18);
+  --shadow-card: 0 10px 30px -10px rgba(42, 107, 180, 0.15);
   --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
@@ -1623,5 +1631,133 @@ footer {
   grid-template-columns: 1fr 1fr;
   gap: 1rem;
   margin-bottom: 1rem;
+}
+
+/* ==========================================================================
+   CUSTOM SKY & OCEAN BLUE PALETTE OVERRIDES
+   ========================================================================== */
+body {
+  background: linear-gradient(180deg, var(--color-5) 0%, var(--color-3) 55%, #edf6ff 100%) !important;
+  color: #0f294a !important;
+}
+
+.navbar {
+  background: linear-gradient(90deg, var(--color-6) 0%, var(--color-2) 100%) !important;
+  border-bottom: 2px solid var(--color-3) !important;
+  box-shadow: 0 4px 20px rgba(42, 107, 180, 0.2);
+}
+
+.nav-logo,
+.nav-link {
+  color: var(--color-5) !important;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--color-3) !important;
+}
+
+.hero-bg-grid {
+  opacity: 0.35;
+  background-image:
+    linear-gradient(rgba(92, 145, 200, 0.14) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(92, 145, 200, 0.14) 1px, transparent 1px);
+}
+
+.section-title,
+.hero-title,
+.hero-typed,
+#typed-role,
+.typed-cursor,
+.project-title,
+.skill-cat-title,
+.exp-role,
+.modal-title,
+h1, h2, h3, h4 {
+  color: var(--color-6) !important;
+}
+
+.section-desc,
+.project-desc,
+.hero-subtitle,
+p,
+li {
+  color: #1e3a5f !important;
+}
+
+.card,
+.skill-category-card,
+.project-card,
+.contact-info-card,
+.cert-item,
+.dsa-topic,
+.modal-box {
+  background: var(--color-5) !important;
+  border: 1.5px solid rgba(92, 145, 200, 0.3) !important;
+  box-shadow: 0 10px 28px rgba(42, 107, 180, 0.1);
+  color: #0f294a !important;
+}
+
+.card:hover,
+.skill-category-card:hover,
+.project-card:hover,
+.contact-info-card:hover,
+.cert-item:hover,
+.dsa-topic:hover {
+  border-color: var(--color-2) !important;
+  box-shadow: 0 14px 34px rgba(42, 107, 180, 0.18);
+}
+
+.project-banner {
+  background: linear-gradient(135deg, var(--color-6) 0%, var(--color-1) 100%) !important;
+  color: var(--color-5) !important;
+  border-bottom: 1px solid rgba(42, 107, 180, 0.2) !important;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--color-6) 0%, var(--color-2) 100%) !important;
+  color: var(--color-5) !important;
+  border: 1.5px solid var(--color-6) !important;
+  font-weight: 700 !important;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, var(--color-2) 0%, var(--color-1) 100%) !important;
+  color: var(--color-5) !important;
+}
+
+.btn-secondary {
+  background: var(--color-5) !important;
+  color: var(--color-6) !important;
+  border: 1.5px solid var(--color-1) !important;
+}
+
+.btn-secondary:hover {
+  background: var(--color-3) !important;
+  color: var(--color-6) !important;
+  border-color: var(--color-6) !important;
+}
+
+.badge,
+.skill-tag {
+  background: var(--color-3) !important;
+  color: var(--color-6) !important;
+  border: 1px solid rgba(70, 125, 185, 0.3) !important;
+}
+
+.form-control {
+  background: var(--color-5) !important;
+  color: #0f294a !important;
+  border: 1.5px solid var(--color-4) !important;
+}
+
+footer {
+  background: linear-gradient(90deg, var(--color-6) 0%, var(--color-2) 100%) !important;
+  color: var(--color-5) !important;
+}
+
+footer p,
+footer div {
+  color: var(--color-5) !important;
 }
 
