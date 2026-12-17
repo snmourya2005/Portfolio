@@ -1637,8 +1637,8 @@ footer {
    CUSTOM SKY & OCEAN BLUE PALETTE OVERRIDES
    ========================================================================== */
 body {
-  background: linear-gradient(180deg, var(--color-5) 0%, var(--color-3) 55%, #edf6ff 100%) !important;
-  color: #0f294a !important;
+  background: linear-gradient(180deg, #fdfeff 0%, #eef6ff 55%, #dff0ff 100%) !important;
+  color: #0b2545 !important;
 }
 
 .navbar {
@@ -1674,7 +1674,7 @@ body {
 .exp-role,
 .modal-title,
 h1, h2, h3, h4 {
-  color: var(--color-6) !important;
+  color: #0066ff !important;
 }
 
 .section-desc,
@@ -1682,7 +1682,7 @@ h1, h2, h3, h4 {
 .hero-subtitle,
 p,
 li {
-  color: #1e3a5f !important;
+  color: #0b2545 !important;
 }
 
 .card,
