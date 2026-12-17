@@ -1804,3 +1804,8 @@ footer div {
   color: #ffffff !important;
 }
 
+/* Override any remaining inline white text on light cards/sections */
+main :not(.btn-primary):not(.project-banner):not(.badge)[style*="color: #fff"] {
+  color: #0b2545 !important;
+}
+
