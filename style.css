@@ -1669,6 +1669,7 @@ body {
 
 .section-title,
 .hero-title,
+.hero-name,
 .hero-typed,
 #typed-role,
 .typed-cursor,
@@ -1676,7 +1677,10 @@ body {
 .skill-cat-title,
 .exp-role,
 .modal-title,
-h1, h2, h3, h4 {
+.text-gradient,
+.text-gradient-spring,
+h1, h2, h3, h4,
+h1 span, h2 span, h3 span, h4 span {
   color: #0066ff !important;
   -webkit-text-fill-color: #0066ff !important;
   background: none !important;
