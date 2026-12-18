@@ -5,152 +5,147 @@
 const portfolioData = {
   personal: {
     name: "S.N. MOURYA",
-    role: "Java Full Stack Developer | Spring Boot, Microservices, React.js & AI Integration",
-    location: "Bengaluru, India (Open to Relocate)",
+    role: "Associate Software Engineer, Java, Spring Boot, React.js, SQL, and AI Integration",
+    location: "Bengaluru, Karnataka, India (Open to Relocate)",
     phone: "+91 8688610728",
     email: "s.n.mourya2005@gmail.com",
     github: "https://github.com/snmourya2005",
     linkedin: "https://www.linkedin.com/in/mourya-sn-1011792b6/",
     leetcode: "https://leetcode.com/u/ytUtdYUYwr/",
     portfolioUrl: "https://portfolio-mocha-theta-14.vercel.app/",
-    profileSummary: "Versatile Java Full Stack Developer (B.Tech in CSE – AI & ML, 2022–2026, ALTS, Anantapur; CGPA: 7.57, First Class with Distinction) with hands-on expertise building enterprise full-stack web applications and microservices using Java, Spring Boot, React.js, and SQL, alongside modern Generative AI / LLM integration (Spring AI, OpenAI & Gemini APIs). Strong grasp of Core Java (OOP, Collections Framework, Multithreading, Streams API) with practical skills in REST API architecture, Hibernate/JPA, and secure JWT authorization. Strong foundation in Data Structures & Algorithms on LeetCode, combined with 8 months of software development internship experience from JSpiders Bengaluru, with a proven track record of shipping production-grade full-stack and AI-augmented applications.",
+    profileSummary: "Associate Software Engineer (B.Tech CSE - AI & ML, 2026) with 8 months of internship experience building REST APIs and microservices using Java 17, Spring Boot, Hibernate/JPA, React.js, SQL, PostgreSQL, Docker, and OpenAI and Gemini APIs. Experienced in normalized relational database design, JWT authentication, and full-stack web development.",
     stats: [
-      { number: "90+", label: "REST APIs Built & Validated (Postman)" },
+      { number: "8 Mo", label: "Software Developer Internship (JSpiders)" },
       { number: "2+", label: "Enterprise Full-Stack & AI Systems" },
-      { number: "7.57", label: "CGPA (First Class with Distinction)" },
-      { number: "100%", label: "Deterministic Fallback Circuit Breaker" }
+      { number: "7.57", label: "CGPA / 10.0 (B.Tech CSE - AI & ML)" },
+      { number: "100%", label: "Deterministic LLM Validation & Fallbacks" }
     ]
   },
 
   skills: [
     {
-      category: "Core Java & OOP",
+      category: "Languages",
       icon: "☕",
       skills: [
-        "Java (Core Java)",
-        "OOP Principles: Inheritance, Polymorphism, Abstraction, Encapsulation",
-        "Collections Framework",
-        "Multithreading & Concurrency",
-        "Exception Handling",
-        "Java 8 Streams API",
-        "Generics"
+        "Java 17 (Core, OOP, Collections, Streams, Multithreading)",
+        "SQL",
+        "JavaScript (ES6+)",
+        "Python (Basics)"
       ]
     },
     {
-      category: "Backend & Microservices",
+      category: "Backend",
       icon: "⚙️",
       skills: [
-        "Spring Boot",
-        "Spring MVC",
-        "RESTful APIs",
-        "Microservices Architecture",
-        "Hibernate ORM",
-        "Spring Data JPA",
-        "Spring Security",
-        "JWT (JSON Web Tokens)",
-        "OpenAPI 3.1 / Swagger",
-        "Postman"
+        "Spring (Boot, MVC, Security, Data JPA)",
+        "JWT",
+        "Hibernate",
+        "REST APIs",
+        "Microservices",
+        "SOLID",
+        "Design Patterns (Basics)"
       ]
     },
     {
-      category: "AI & LLM Integration (Java)",
+      category: "Frontend",
+      icon: "⚛️",
+      skills: [
+        "React.js (Hooks, State Management)",
+        "HTML5",
+        "CSS3",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      category: "Databases",
+      icon: "🗄️",
+      skills: [
+        "PostgreSQL",
+        "Oracle SQL",
+        "Schema Normalization",
+        "ACID Transactions",
+        "Query Indexing"
+      ]
+    },
+    {
+      category: "AI & LLMs",
       icon: "🧠",
       skills: [
         "Spring AI",
-        "OpenAI & Gemini API Integration",
-        "Prompt Engineering (ExcelR Certified)",
-        "RAG Architecture",
-        "Vector Embeddings",
-        "Multi-Provider AI Abstraction",
-        "JSON/POJO Structured Output Parsing",
-        "Deterministic Fallbacks"
+        "OpenAI & Gemini APIs",
+        "Prompt Engineering",
+        "RAG",
+        "MCP",
+        "Vector DB",
+        "Embeddings"
       ]
     },
     {
-      category: "Frontend & UI Development",
-      icon: "⚛️",
-      skills: [
-        "React.js",
-        "JavaScript (ES6+)",
-        "HTML5",
-        "CSS3",
-        "Responsive Design",
-        "Axios",
-        "Client-Server Data Binding",
-        "Webhooks",
-        "CORS Configuration"
-      ]
-    },
-    {
-      category: "Databases & Storage",
-      icon: "🗄️",
-      skills: [
-        "MySQL",
-        "PostgreSQL",
-        "Oracle SQL",
-        "Relational Schema Normalization",
-        "Complex SQL Queries",
-        "ACID Transactions",
-        "MongoDB"
-      ]
-    },
-    {
-      category: "Cloud, DevOps & Testing",
+      category: "Tools & Cloud",
       icon: "🛠️",
       skills: [
-        "Docker Containerization",
-        "Microsoft Azure Cloud Basics",
+        "Agile Scrum",
+        "SDLC",
         "Git & GitHub",
         "Maven",
+        "Postman",
+        "Docker",
         "JUnit 5",
-        "Mockito",
-        "Agile/Scrum Methodologies"
+        "AWS (Basics)",
+        "Kafka (Basics)",
+        "Kubernetes (Basics)"
       ]
     }
   ],
 
   dsaTopics: [
-    { name: "Arrays & Strings", icon: "📊" },
-    { name: "Linked Lists", icon: "🔗" },
-    { name: "Stacks & Queues", icon: "🥞" },
+    { name: "Arrays & Two Pointers", icon: "📊" },
     { name: "Hashing & HashMaps", icon: "🔑" },
-    { name: "Sets & Two Pointers", icon: "🎯" },
-    { name: "Searching & Sorting", icon: "🔍" },
+    { name: "Stacks & Queues", icon: "🥞" },
+    { name: "Linked Lists", icon: "🔗" },
+    { name: "Recursion & Backtracking", icon: "🔄" },
+    { name: "Greedy & Dynamic Programming", icon: "🎯" },
     { name: "Trees & Graphs", icon: "🌳" },
-    { name: "Recursion & Big-O", icon: "🔄" }
+    { name: "Big-O Complexity", icon: "⚡" }
   ],
 
   projects: [
     {
       id: "healthcare-bot",
-      title: "AI Health Triage & Symptom Assessment Platform",
-      demoName: "AH Live Demo",
+      title: "AI Health Triage & Decision Support Platform",
+      demoName: "Live Demo",
       liveUrl: "https://ai-health-checker-frontend.vercel.app/",
+      backendRepo: "https://github.com/snmourya2005/ai_health_checker",
+      frontendRepo: "https://github.com/snmourya2005/ai-health-checker-frontend",
       badge: "Enterprise Full Stack & AI-Integrated",
-      tech: ["Spring Boot", "React.js", "Spring AI / LLM APIs (OpenAI, Gemini)", "Java Rule Engine", "OpenAPI 3.1", "Docker", "Spring Security", "JWT"],
-      shortDesc: "Architected an enterprise-grade AI health triage platform integrating Spring AI with OpenAI & Gemini APIs for natural language symptom extraction and multi-provider AI abstraction.",
+      tech: ["Java 17", "Spring Boot", "Spring AI", "OpenAI and Gemini APIs", "Prompt Engineering", "React.js", "Docker", "RESTful APIs"],
+      shortDesc: "Engineered an AI health triage app using Spring AI, OpenAI, and Gemini APIs to classify symptom risk tiers.",
       bullets: [
-        "Architected an enterprise-grade AI health triage platform integrating Spring AI with OpenAI & Gemini APIs for natural language symptom extraction and multi-provider AI abstraction.",
-        "Implemented a high-precision deterministic Java Rule Engine that validates LLM responses, eliminates clinical hallucinations, and classifies triage urgency (Emergency Red Flag, Urgent, Self-Care).",
-        "Engineered a 100% offline fallback circuit breaker in Java with Jakarta @Valid request validation and interactive OpenAPI 3.1 Swagger documentation, ensuring zero downtime during API timeouts.",
-        "Developed a responsive React.js UI with dynamic triage cards, structured home care guidance, and specialist referral routing; containerized the multi-tier application using Docker."
+        "Engineered an AI health triage app using Spring AI, OpenAI, and Gemini APIs to classify symptom risk tiers.",
+        "Designed few-shot prompt templates enforcing strict JSON schema rules for structured LLM outputs.",
+        "Enforced Java exception-handling validation guards and fallback rules to catch malformed LLM outputs.",
+        "Validated REST endpoints in Postman and integrated a React.js frontend for symptom triage workflows.",
+        "Containerized backend services with Docker for consistent local and cloud deployment."
       ],
       interactiveType: "chatbot",
       interactiveLabel: "⚡ Launch Interactive Simulator"
     },
     {
       id: "courier-logistics",
-      title: "Courier Logistics & Shipment Tracking System",
-      demoName: "CL Live Demo",
+      title: "Courier Logistics & Supply Chain Tracking Platform",
+      demoName: "Live Demo",
       liveUrl: "https://logistics-courier-front-end.vercel.app/",
+      backendRepo: "https://github.com/snmourya2005/Logistics-Courier-Backend",
+      frontendRepo: "https://github.com/snmourya2005/Logistics-Courier-FrontEnd",
       badge: "Enterprise Full Stack Logistics",
-      tech: ["Spring Boot", "React.js", "MySQL", "Hibernate/JPA", "RESTful APIs", "Axios", "Docker", "Git", "JUnit 5"],
-      shortDesc: "Developed a full-stack logistics platform featuring dynamic shipping rate calculations, multi-step consignment booking wizard, and client CRM management.",
+      tech: ["Java 17", "Spring Boot", "Spring Security", "Microservices", "React.js", "PostgreSQL", "Docker", "JWT", "RESTful APIs", "Maven"],
+      shortDesc: "Developed a full-stack parcel booking and tracking platform with RBAC for customers, staff, and admins.",
       bullets: [
-        "Developed a full-stack logistics platform featuring dynamic shipping rate calculations, multi-step consignment booking wizard, and client CRM management.",
-        "Implemented 40+ secure RESTful APIs in Spring Boot managing consignments, warehouse transit hubs, delivery fleet assignment, and automated billing settlements.",
-        "Built real-time package tracking UI in React.js with interactive visual milestone steppers and printable consignment waybills.",
-        "Designed normalized MySQL relational schema using Spring Data JPA with entity relationships for packages, tracking history waypoints, and delivery agents."
+        "Developed a full-stack parcel booking and tracking platform with RBAC for customers, staff, and admins.",
+        "Implemented dispatch state transitions and consignment pricing logic across Spring Boot microservices.",
+        "Normalized PostgreSQL schemas with ACID transactions and audit logs for shipment status updates.",
+        "Integrated a React.js frontend with Spring Boot REST APIs for parcel booking and tracking.",
+        "Secured endpoints with stateless JWT authentication, input validation, and Docker containerization."
       ],
       interactiveType: "logistics-explorer",
       interactiveLabel: "⚡ Launch Interactive Simulator"
@@ -159,49 +154,50 @@ const portfolioData = {
 
   experience: [
     {
-      role: "Full Stack Developer Intern",
+      role: "Software Developer Intern",
       company: "JSpiders",
-      location: "BTM Bengaluru",
-      period: "January 2026 – August 2026",
+      location: "Bengaluru, India",
+      period: "Jan 2026 - Aug 2026",
       highlights: [
-        "Developed full-stack web applications using React.js and Spring Boot as part of a collaborative Agile development team.",
-        "Constructed, documented, and validated 90+ REST APIs using Postman; connected backend endpoints with frontend components end-to-end.",
-        "Resolved CORS configuration errors, API connectivity bottlenecks, and managed SQL database transactions to support core application workflows.",
-        "Participated in sprint reviews and code refactoring; utilized Git for collaborative version control and authored unit tests using JUnit 5."
+        "Built Java 17 REST APIs and microservices using Spring Boot, Spring MVC, and Spring Data JPA.",
+        "Structured layered OOP modules with exception handling across controller, service, and repository tiers.",
+        "Modeled normalized Oracle SQL schemas, joins, and column indexes across relational tables.",
+        "Validated JSON REST endpoints in Postman and debugged pre-release defects across SDLC workflows.",
+        "Authored JUnit 5 unit tests and collaborated in GitHub peer code reviews and Agile Scrum standups."
       ]
     }
   ],
 
   education: [
     {
-      degree: "B.Tech in Computer Science Engineering (AI & ML)",
-      institution: "ALTS, Anantapur (Anantha Lakshmi Institute of Technology and Sciences)",
-      location: "Anantapur",
-      period: "2022 – 2026",
-      score: "CGPA: 7.57 (First Class with Distinction, 0 Active Backlogs)"
+      degree: "B.Tech, Computer Science Engineering (AI & ML)",
+      institution: "Anantha Lakshmi Institute of Technology and Sciences, Anantapur",
+      location: "Anantapur, Andhra Pradesh",
+      period: "Sep 2022 - Jun 2026",
+      score: "CGPA: 7.57 / 10.0"
     }
   ],
 
   certifications: [
     {
-      title: "Java Full Stack Development Certification",
-      issuer: "Udemy / JSpiders",
-      icon: "📜"
+      title: "Full-Stack Java Development",
+      issuer: "JSpiders",
+      icon: "🏆"
     },
     {
-      title: "Prompt Engineering Certification",
+      title: "Prompt Engineering",
       issuer: "ExcelR",
-      icon: "💡"
-    },
-    {
-      title: "AI-ML Virtual Internship",
-      issuer: "EduSkills Academy",
       icon: "🤖"
     },
     {
-      title: "Participant, Smart India Hackathon — Rapid Prototyping",
+      title: "Participant, Smart India Hackathon",
       issuer: "Smart India Hackathon",
-      icon: "🏆"
+      icon: "🚀"
+    },
+    {
+      title: "Agile Process & Software Engineering",
+      issuer: "Certified",
+      icon: "📜"
     }
   ]
 };
