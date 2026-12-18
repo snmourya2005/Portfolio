@@ -1634,37 +1634,38 @@ footer {
 }
 
 /* ==========================================================================
-   CUSTOM SKY & OCEAN BLUE PALETTE OVERRIDES
+   TAILWIND SHOWCASE INSPIRED THEME (CLEAN WHITE, SLATE-900 & SKY-600)
    ========================================================================== */
 body {
-  background: linear-gradient(180deg, #fdfeff 0%, #eef6ff 55%, #dff0ff 100%) !important;
-  color: #0b2545 !important;
+  background: #ffffff !important;
+  color: #0f172a !important;
 }
 
 .glass-nav,
 .navbar {
-  background: linear-gradient(90deg, var(--color-6) 0%, var(--color-2) 100%) !important;
-  border-bottom: 2px solid var(--color-3) !important;
-  box-shadow: 0 4px 20px rgba(42, 107, 180, 0.2);
+  background: #0f172a !important;
+  border-bottom: 1px solid #1e293b !important;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.12);
 }
 
 .glass-nav .nav-brand,
 .glass-nav .nav-brand span,
 .nav-logo,
-.nav-link {
+.nav-link,
+.mobile-toggle {
   color: #ffffff !important;
 }
 
 .nav-link:hover,
 .nav-link.active {
-  color: var(--color-3) !important;
+  color: #38bdf8 !important;
 }
 
 .hero-bg-grid {
   opacity: 0.35;
   background-image:
-    linear-gradient(rgba(92, 145, 200, 0.14) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(92, 145, 200, 0.14) 1px, transparent 1px);
+    linear-gradient(rgba(14, 165, 233, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(14, 165, 233, 0.08) 1px, transparent 1px);
 }
 
 .section-title,
@@ -1681,17 +1682,18 @@ body {
 .text-gradient-spring,
 h1, h2, h3, h4,
 h1 span, h2 span, h3 span, h4 span {
-  color: #0066ff !important;
-  -webkit-text-fill-color: #0066ff !important;
+  color: #0f172a !important;
+  -webkit-text-fill-color: #0f172a !important;
   background: none !important;
 }
 
 .section-desc,
 .project-desc,
 .hero-subtitle,
+.hero-bio,
 p,
 li {
-  color: #0b2545 !important;
+  color: #475569 !important;
 }
 
 .card,
@@ -1700,11 +1702,14 @@ li {
 .contact-info-card,
 .cert-item,
 .dsa-topic,
+.stat-card,
+.highlight-item,
+.social-link,
 .modal-box {
-  background: var(--color-5) !important;
-  border: 1.5px solid rgba(92, 145, 200, 0.3) !important;
-  box-shadow: 0 10px 28px rgba(42, 107, 180, 0.1);
-  color: #0f294a !important;
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06) !important;
+  color: #0f172a !important;
 }
 
 .card:hover,
@@ -1713,61 +1718,68 @@ li {
 .contact-info-card:hover,
 .cert-item:hover,
 .dsa-topic:hover {
-  border-color: var(--color-2) !important;
-  box-shadow: 0 14px 34px rgba(42, 107, 180, 0.18);
+  border-color: #0ea5e9 !important;
+  box-shadow: 0 10px 28px rgba(14, 165, 233, 0.12) !important;
 }
 
 .project-banner {
-  background: linear-gradient(135deg, var(--color-6) 0%, var(--color-1) 100%) !important;
-  color: var(--color-5) !important;
-  border-bottom: 1px solid rgba(42, 107, 180, 0.2) !important;
+  background: linear-gradient(135deg, #0f172a 0%, #0284c7 100%) !important;
+  color: #ffffff !important;
+  border-bottom: 1px solid #e2e8f0 !important;
+}
+
+.project-badge-pill {
+  background: #ffffff !important;
+  color: #0284c7 !important;
+  border: 1px solid #bae6fd !important;
+  -webkit-text-fill-color: #0284c7 !important;
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, var(--color-6) 0%, var(--color-2) 100%) !important;
-  color: var(--color-5) !important;
-  border: 1.5px solid var(--color-6) !important;
-  font-weight: 700 !important;
+  background: #0ea5e9 !important;
+  color: #ffffff !important;
+  border: 1px solid #0ea5e9 !important;
+  font-weight: 600 !important;
 }
 
 .btn-primary:hover {
-  background: linear-gradient(135deg, var(--color-2) 0%, var(--color-1) 100%) !important;
-  color: var(--color-5) !important;
+  background: #0284c7 !important;
+  color: #ffffff !important;
 }
 
 .btn-secondary {
-  background: var(--color-5) !important;
-  color: var(--color-6) !important;
-  border: 1.5px solid var(--color-1) !important;
+  background: #ffffff !important;
+  color: #0f172a !important;
+  border: 1px solid #cbd5e1 !important;
 }
 
 .btn-secondary:hover {
-  background: var(--color-3) !important;
-  color: var(--color-6) !important;
-  border-color: var(--color-6) !important;
+  background: #f8fafc !important;
+  color: #0284c7 !important;
+  border-color: #0ea5e9 !important;
 }
 
 .badge,
 .skill-tag {
-  background: var(--color-3) !important;
-  color: var(--color-6) !important;
-  border: 1px solid rgba(70, 125, 185, 0.3) !important;
+  background: #f0f9ff !important;
+  color: #0369a1 !important;
+  border: 1px solid #bae6fd !important;
 }
 
 .form-control {
-  background: var(--color-5) !important;
-  color: #0f294a !important;
-  border: 1.5px solid var(--color-4) !important;
+  background: #f8fafc !important;
+  color: #0f172a !important;
+  border: 1px solid #cbd5e1 !important;
 }
 
 footer {
-  background: linear-gradient(90deg, var(--color-6) 0%, var(--color-2) 100%) !important;
-  color: var(--color-5) !important;
+  background: #0f172a !important;
+  color: #ffffff !important;
 }
 
 footer p,
 footer div {
-  color: var(--color-5) !important;
+  color: #ffffff !important;
 }
 
 /* Contrast & Visibility Fixes */
